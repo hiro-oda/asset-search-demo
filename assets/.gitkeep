@@ -1,0 +1,3 @@
+# このフォルダに検索対象の2Dアセット画像を置きます（.png / .jpg / .webp など）。
+# ここの画像は Git にはコミットされず、build-index 実行時に Vercel Blob へアップロードされます。
+# 動作確認用サンプルは npm run fetch-images で取得できます。

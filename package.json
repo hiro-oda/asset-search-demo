@@ -1,0 +1,30 @@
+{
+  "name": "siglip2-jp-asset-search",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch-images": "node scripts/fetch-sample-images.mjs",
+    "build-index": "node --env-file-if-exists=.env.local scripts/build-index.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vercel/blob": "^2.5.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "sharp": "^0.34.5",
+    "typescript": "^6.0.0",
+    "vite": "^8.1.0"
+  }
+}

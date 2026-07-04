@@ -1,0 +1,20 @@
+node_modules
+dist
+.vercel
+*.log
+.DS_Store
+
+# ローカル環境変数（Blobトークンなど。絶対にコミットしない）
+.env
+.env.local
+.env.*.local
+
+# 元画像（assets/）はコミットしない。画像は Vercel Blob に配信される。
+assets/*
+!assets/.gitkeep
+
+# インデックス構築の再開用キャッシュ
+.cache
+
+# 注意: 生成物 public/embeddings.bin と public/metadata.json は
+#       Vercel での静的配信に必要なので **コミットする**（無視しない）。
